@@ -186,3 +186,6 @@ footer b{color:#9fb0c8}
 @media(max-width:620px){
   .bar{padding:10px 22px}
 }
+
+/* Dau "+" = so toi thieu */
+sup.plus{font-size:.7em;color:var(--accent);margin-left:1px;cursor:help;font-weight:700}

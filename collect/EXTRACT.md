@@ -20,8 +20,15 @@ thêm và chạy lại một lần nữa trước khi bỏ qua — trang YouTube
 dựng lưới video.
 
 ```js
+// Cuon toi khi du "max" video hoac da thay 2 video tu 1 thang tro len (qua moc 30 ngay).
 async function grab(max){
-  for(let i=0;i<4;i++){ window.scrollBy(0,2000); await new Promise(r=>setTimeout(r,1200)); }
+  const old = () => [...document.querySelectorAll('ytd-rich-item-renderer,ytd-grid-video-renderer')]
+    .filter(c => /(tháng|month|năm|year)/i.test(c.innerText||'')).length;
+  for(let i=0;i<15;i++){
+    const n=document.querySelectorAll('ytd-rich-item-renderer,ytd-grid-video-renderer').length;
+    if(n>=max || old()>=2) break;
+    window.scrollBy(0,2500); await new Promise(r=>setTimeout(r,1200));
+  }
   window.scrollTo(0,0); await new Promise(r=>setTimeout(r,500));
   const seen=new Set(), out=[];
   for(const a of document.querySelectorAll('a[href*="/watch?v="]')){
@@ -37,14 +44,17 @@ async function grab(max){
   }
   return out;
 }
-JSON.stringify({ch:document.title, v: await grab(14)})
+JSON.stringify({ch:document.title, v: await grab(40)})
 ```
+
+Lấy đủ để cột "30 ngày" đúng: đoạn trên tự cuộn tới khi qua mốc 1 tháng (tối đa 40 video).
+Ghi vào file tuần **tất cả** video lấy được, kể cả video cũ hơn 30 ngày.
 
 ## Chuẩn hoá về định dạng của site
 
 - `views`: `"470 N"` → `470000`, `"1,2 N"` → `1200`, `"169"` → `169`
   (N = nghìn, Tr = triệu, dấu phẩy là dấu thập phân)
-- `age` → `days`: giờ→0, ngày→×1, tuần→×7, tháng→×30, năm→×365
+- `age` → `days`: giờ→0, ngày→×1, tuần→×7, tháng→×30 + 1 ("1 tháng trước" = 31, vì YouTube chỉ ghi "tháng" khi đã quá 30 ngày), năm→×365
 - `title_zh`: dịch sang tiếng Trung giản thể
 - Giữ nguyên `id`, `len`, `title`
 
@@ -80,9 +90,17 @@ Mỗi fanpage đều lấy từ link Facebook trên website chính thức tại 
 
 1. Mở fanpage, chờ 5 giây.
 2. Chạy toàn bộ nội dung `collect/fb_grab.js`, nối thêm dòng
-   `window.__fb = await grabFB(15); JSON.stringify({lo: __fb.loggedOut, p: __fb.posts.map(p => [p.id, p.url.replace('https://www.facebook.com',''), p.type, p.text.slice(0,170), p.reactions, p.comments, p.shares, p.days])})`
+   `window.__fb = await grabFB(80, 30); JSON.stringify({lo: __fb.loggedOut, more: __fb.more, capped: __fb.capped, n: __fb.posts.length})`
    ở cuối. Script tự cuộn trang, giả lập rê chuột vào mốc thời gian của từng bài để
-   đọc ngày đăng, và đọc cảm xúc / bình luận / chia sẻ. Mất khoảng 1 phút mỗi trang.
+   đọc ngày đăng, và đọc cảm xúc / bình luận / chia sẻ. Mỗi lần gọi chạy tối đa ~50 giây.
+   **Nếu `more: true` thì gọi lại** `window.__fb = await grabFB(80, 30); JSON.stringify({lo: __fb.loggedOut, more: __fb.more, capped: __fb.capped, n: __fb.posts.length})`
+   (không cần dán lại cả file — script nhớ chỗ đang dừng) cho tới khi `more: false`.
+   Script dừng khi đã qua mốc 30 ngày (gặp 2 bài liên tiếp cũ hơn 30 ngày), hoặc đủ 80 bài.
+   Sau đó lấy dữ liệu bằng:
+   `JSON.stringify(__fb.posts.map(p => [p.id, p.url.replace('https://www.facebook.com',''), p.type, p.text.slice(0,170), p.reactions, p.comments, p.shares, p.days]))`
+   (nhiều bài thì lấy theo từng đoạn `.slice(0,40)`, `.slice(40)` để kết quả không quá dài).
+   Ghi vào file tuần **tất cả** bài lấy được, kể cả bài cũ hơn 30 ngày. `capped: true` nghĩa là
+   hãng đăng hơn 80 bài/30 ngày; trang sẽ tự hiện số 30 ngày kèm dấu "+".
 3. `lo: true` nghĩa là Facebook đã đăng xuất → dừng phần Facebook, báo người dùng
    đăng nhập lại. Nếu `p` rỗng hoặc dưới 3 bài: chờ 5 giây, chạy lại một lần;
    vẫn rỗng thì ghi nhận hãng đó không lấy được.

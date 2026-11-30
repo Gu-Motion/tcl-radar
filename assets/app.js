@@ -21,6 +21,7 @@ const T = {
     fbpage: 'Fanpage',
     gallery: 'Thiết kế bài đăng Facebook', gallery_sub: 'Ảnh chụp thiết kế các bài đăng trong tuần của từng hãng, để tham khảo phong cách. Bấm vào ảnh để xem cỡ lớn.',
     open_post: 'Mở bài trên Facebook ↗', plat_all: 'Chung',
+    lb_tip: 'Ít nhất: số bài thật có thể nhiều hơn (tuần này chưa lấy đủ bài cũ).',
     th_paid: 'Dấu hiệu đẩy media',
     yes: 'có', no: 'không thấy',
     s7: 'bài trong 7 ngày', s30: 'bài trong 30 ngày',
@@ -31,7 +32,7 @@ const T = {
           d < 7 ? `${d} ngày trước` : d < 30 ? `${Math.round(d / 7)} tuần trước` :
           d < 365 ? `${Math.round(d / 30)} tháng trước` : `${Math.round(d / 365)} năm trước`,
     f1: '<b>Cách đọc:</b> YouTube tính theo lượt xem; Facebook tính theo tổng tương tác (cảm xúc + bình luận + chia sẻ), vì Facebook không công khai lượt xem bài đăng. Hai con số này không so trực tiếp với nhau. "Dấu hiệu đẩy media" bật khi một bài cao gấp từ 10 lần trở lên so với trung vị của chính kênh đó trên cùng nền tảng (tối thiểu 10.000 lượt xem với YouTube, 1.000 tương tác với Facebook). Đây là suy luận, không phải số liệu chi tiêu thật.',
-    f2: '<b>Giới hạn:</b> Số liệu là con số tại thời điểm lấy dữ liệu. Không bao gồm quảng cáo chỉ chạy trong luồng tin (dark post) mà không đăng lên trang. Facebook chỉ lấy 15 bài mới nhất mỗi trang, nên với hãng đăng dày, cột 30 ngày có thể thấp hơn thực tế.',
+    f2: '<b>Giới hạn:</b> Số liệu là con số tại thời điểm lấy dữ liệu. Không bao gồm quảng cáo chỉ chạy trong luồng tin (dark post) mà không đăng lên trang. Số có dấu "+" là con số tối thiểu: hệ thống chưa lấy đủ bài cũ tới mốc đó (các tuần trước 07/12 chỉ lấy 15 bài Facebook và 14 video YouTube mỗi hãng), nên số thật có thể cao hơn.',
     f3: '<b>Cập nhật:</b> tự động vào 9:00 sáng thứ Hai hằng tuần.'
   },
   zh: {
@@ -43,6 +44,7 @@ const T = {
     fbpage: '粉丝页',
     gallery: 'Facebook 帖子设计', gallery_sub: '各品牌本周帖子的设计截图，供参考风格。点击图片查看大图。',
     open_post: '在 Facebook 打开帖子 ↗', plat_all: '综合',
+    lb_tip: '至少：实际数量可能更多（本周未抓取到足够早的内容）。',
     th_paid: '媒体投放迹象',
     yes: '有', no: '未发现',
     s7: '条 / 7 天', s30: '条 / 30 天',
@@ -53,7 +55,7 @@ const T = {
           d < 7 ? `${d} 天前` : d < 30 ? `${Math.round(d / 7)} 周前` :
           d < 365 ? `${Math.round(d / 30)} 个月前` : `${Math.round(d / 365)} 年前`,
     f1: '<b>读法：</b>YouTube 按播放量计；Facebook 按总互动（表情 + 评论 + 分享）计，因为 Facebook 不公开帖子播放量。两者不可直接比较。当某条内容达到同一平台上该频道中位数的 10 倍或以上时（YouTube 至少 1 万次播放，Facebook 至少 1,000 次互动），标记为「媒体投放迹象」。这是推断，并非真实投放数据。',
-    f2: '<b>局限：</b>数据为抓取时点的数值，不包含仅在信息流中投放、未发布到主页的广告（暗帖）。Facebook 每页仅抓取最新 15 条，发帖频繁的品牌其 30 天数据可能偏低。',
+    f2: '<b>局限：</b>数据为抓取时点的数值，不包含仅在信息流中投放、未发布到主页的广告（暗帖）。带「+」的数字为最低值：系统未抓取到足够早的内容（12/07 之前每个品牌仅抓取 15 条 Facebook 帖子和 14 个 YouTube 视频），实际数量可能更高。',
     f3: '<b>更新：</b>每周一上午 9:00 自动更新。'
   }
 };
@@ -95,7 +97,10 @@ function statsOf(items) {
                          paid.add(k + ':' + i.id); });
     per[k] = { med, max: Math.max(...vals) };
   });
+  // Neu bai cu nhat lay duoc van con trong moc N ngay thi so dem chi la "it nhat" (du lieu bi cat bot).
+  const lb = d => Object.keys(bySrc).some(k => Math.max(...bySrc[k].map(i => i.days)) <= d);
   return {
+    lb7: lb(7), lb30: lb(30),
     n7: items.filter(i => i.days <= 7).length,
     n30: items.filter(i => i.days <= 30).length,
     fresh: items.length ? Math.min(...items.map(i => i.days)) : null,
@@ -109,6 +114,11 @@ function perCell(st, key) {
   if (!ks.length) return '—';
   return ks.map(k => `<span class="pm">${fmt(st.per[k][key])}` +
     `<small> ${esc(SOURCES[k].mshort[lang])}</small></span>`).join('<br>');
+}
+
+// So dem kem dau "+" khi chi la con so toi thieu.
+function cnt(n, low) {
+  return low ? `${n}<sup class="plus" title="${esc(T[lang].lb_tip)}">+</sup>` : String(n);
 }
 
 function visible(b) {
@@ -149,7 +159,7 @@ function render() {
     .sort((x, y) => y.st.n30 - x.st.n30 || (x.st.fresh ?? 999) - (y.st.fresh ?? 999));
   $('#tbl tbody').innerHTML = rows.map(({ b, st }) => `<tr>
     <td><span class="dot" style="--c:${COLOR[b.brand] || '#888'}"></span>${esc(b.brand)}</td>
-    <td class="num">${st.n7}</td><td class="num">${st.n30}</td>
+    <td class="num">${cnt(st.n7, st.lb7)}</td><td class="num">${cnt(st.n30, st.lb30)}</td>
     <td class="num">${st.fresh ?? '—'}</td><td class="num">${perCell(st, 'med')}</td>
     <td class="num">${perCell(st, 'max')}</td>
     <td>${st.paid.size ? `<span class="tag">${t.yes}</span>`
@@ -183,8 +193,8 @@ function render() {
       <header><h2><span class="dot" style="--c:${c}"></span>${esc(b.brand)}</h2>
       <div class="srcs">${chs}</div></header>
       <div class="stats">
-        <div><b>${st.n7}</b><span>${t.s7}</span></div>
-        <div><b>${st.n30}</b><span>${t.s30}</span></div>
+        <div><b>${cnt(st.n7, st.lb7)}</b><span>${t.s7}</span></div>
+        <div><b>${cnt(st.n30, st.lb30)}</b><span>${t.s30}</span></div>
         <div><b>${st.fresh ?? '—'}</b><span>${t.sfresh}</span></div>
         <div><b>${perCell(st, 'med')}</b><span>${t.smed}</span></div>
       </div>
