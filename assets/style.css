@@ -189,3 +189,6 @@ footer b{color:#9fb0c8}
 
 /* Dau "+" = so toi thieu */
 sup.plus{font-size:.7em;color:var(--accent);margin-left:1px;cursor:help;font-weight:700}
+/* Tam an cot 30 ngay: con 3 o thong ke */
+.stats{grid-template-columns:repeat(3,1fr)}
+@media(max-width:620px){.stats{grid-template-columns:repeat(3,1fr)}}

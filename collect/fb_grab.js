@@ -7,10 +7,7 @@
 // - Chu trong phan dau bai bi xao tron chong scraping; ngay dang va link bai chi hien khi re chuot
 //   vao moc thoi gian (tooltip + href). Script gia lap re chuot de doc.
 // - So tuong tac nam trong aria-label cua cac nut "Binh luan ..., N binh luan" / "Chia se ..., N luot chia se".
-// Goi lap lai: moi lan chay toi da ~budgetMs roi tra ve; neu "more" = true thi goi tiep (tiep tuc tu cho cu).
-// Dung khi: du "max" bai, HOAC da gap 2 bai lien tiep cu hon maxDays ngay (bai ghim cu chi tinh 1), HOAC het bai.
-async function grabFB(max = 80, maxDays = 30, budgetMs = 50000) {
-  const t0 = Date.now();
+async function grabFB(max) {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const num = s => {                       // "1,2K" "1.2K" "2 N" "3,4 Tr" "1M" "15"
     if (!s) return 0;
@@ -55,10 +52,7 @@ async function grabFB(max = 80, maxDays = 30, budgetMs = 50000) {
     return tip;
   };
 
-  // Trang thai luu tren window de goi lai nhieu lan tren cung mot trang
-  if (!window.__fbS || window.__fbS.path !== location.pathname)
-    window.__fbS = { path: location.pathname, done: new WeakSet(), seen: new Set(), posts: [], old: 0, idle: 0, step: 0 };
-  const S = window.__fbS, done = S.done, seen = S.seen, posts = S.posts;
+  const done = new WeakSet(), seen = new Set(), posts = [];
   const handle = async p => {
     done.add(p);
     // nut "Xem them" trong phan noi dung
@@ -125,30 +119,22 @@ async function grabFB(max = 80, maxDays = 30, budgetMs = 50000) {
                  date: date ? iso(date) : null, img });
   };
 
-  const finished = () => posts.length >= max || S.old >= 2 || S.idle >= 6 || S.step >= 120;
   if (!loggedOut) {
-    while (!finished() && Date.now() - t0 < budgetMs) {
+    let idle = 0;
+    for (let step = 0; step < 40 && posts.length < max && idle < 6; step++) {
       const before = posts.length;
       for (const p of document.querySelectorAll('[aria-posinset]')) {
         if (done.has(p) || !(p.innerText || '').trim()) continue;
         p.scrollIntoView({ block: 'center' }); await sleep(600);
-        const n = posts.length;
         await handle(p);
-        if (posts.length > n) {               // dem bai cu lien tiep de biet da qua moc maxDays
-          const d = posts[posts.length - 1].days;
-          S.old = (d !== null && d > maxDays) ? S.old + 1 : 0;
-        }
-        if (finished() || Date.now() - t0 >= budgetMs) break;
+        if (posts.length >= max) break;
       }
-      S.idle = posts.length === before ? S.idle + 1 : 0; S.step++;
-      if (!finished()) { window.scrollBy(0, 1800); await sleep(1500); }
+      idle = posts.length === before ? idle + 1 : 0;
+      window.scrollBy(0, 1800); await sleep(1500);
     }
   }
-  const more = !loggedOut && !finished();
-  // capped = dung vi du "max" bai ma chua cham moc maxDays -> so bai 30 ngay co the con thieu
-  const capped = posts.length >= max && S.old < 2;
-  if (!more) window.scrollTo(0, 0);
-  return { page: document.title.replace(/^\(\d+\)\s*/, '').replace(/\s*\|\s*Facebook$/, ''), loggedOut, posts, more, capped };
+  window.scrollTo(0, 0);
+  return { page: document.title.replace(/^\(\d+\)\s*/, '').replace(/\s*\|\s*Facebook$/, ''), loggedOut, posts };
 }
 
 // Thu nho anh bai dang thanh JPEG rong toi da 400px, tra ve base64 (khong co tien to data:)
