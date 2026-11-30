@@ -277,6 +277,13 @@ function setLang(l) {
     document.addEventListener('mouseleave', () => document.body.classList.remove('mouse-on'));
   }
 
+  // Thanh dinh: them bong khi da dinh len dau trang.
+  const bar = $('#bar');
+  if (bar) {
+    const onScroll = () => bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= 0 && scrollY > 0);
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
   setLang(lang);
   const idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
   const weeks = idx.weeks.slice().sort().reverse();
