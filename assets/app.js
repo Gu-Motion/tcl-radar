@@ -1,4 +1,4 @@
-/* Radar doi thu — renderer song ngu (vi / zh)
+/* TCL Radar — renderer song ngu (vi / zh)
    Du lieu: data/index.json -> danh sach tuan; data/<tuan>.json -> noi dung tuan.
    Moi item co "source" (youtube | facebook). Khai bao nguon trong SOURCES ben duoi. */
 
@@ -13,7 +13,7 @@ const SOURCES = {
 
 const T = {
   vi: {
-    title: 'Radar đối thủ',
+    title: 'TCL Radar',
     notes: 'Nhận định tuần này', compare: 'So sánh nhanh',
     latest: 'Nội dung mới nhất từng hãng', all: 'Tất cả',
     th_brand: 'Thương hiệu', th_7: '7 ngày', th_30: '30 ngày',
@@ -21,6 +21,8 @@ const T = {
     fbpage: 'Fanpage',
     gallery: 'Thiết kế bài đăng Facebook', gallery_sub: 'Ảnh chụp thiết kế các bài đăng trong tuần của từng hãng, để tham khảo phong cách. Bấm vào ảnh để xem cỡ lớn.',
     open_post: 'Mở bài trên Facebook ↗', plat_all: 'Chung',
+    tagline: 'Theo dõi đối thủ hằng tuần · đội Marketing TCL Việt Nam',
+    legend: 'Viền đỏ = bài có dấu hiệu đẩy media',
     th_paid: 'Dấu hiệu đẩy media',
     yes: 'có', no: 'không thấy',
     s7: 'bài trong 7 ngày', s30: 'bài trong 30 ngày',
@@ -35,7 +37,7 @@ const T = {
     f3: '<b>Cập nhật:</b> tự động vào 9:00 sáng thứ Hai hằng tuần.'
   },
   zh: {
-    title: '竞品雷达',
+    title: 'TCL 雷达',
     notes: '本周观察', compare: '快速对比',
     latest: '各品牌最新内容', all: '全部',
     th_brand: '品牌', th_7: '7 天', th_30: '30 天',
@@ -43,6 +45,8 @@ const T = {
     fbpage: '粉丝页',
     gallery: 'Facebook 帖子设计', gallery_sub: '各品牌本周帖子的设计截图，供参考风格。点击图片查看大图。',
     open_post: '在 Facebook 打开帖子 ↗', plat_all: '综合',
+    tagline: '每周竞品追踪 · TCL 越南市场部',
+    legend: '红框 = 疑似媒体投放的内容',
     th_paid: '媒体投放迹象',
     yes: '有', no: '未发现',
     s7: '条 / 7 天', s30: '条 / 30 天',
@@ -59,7 +63,7 @@ const T = {
 };
 
 const COLOR = { Samsung:'#2f6fe4', Toshiba:'#e4392f', LG:'#b4365c',
-                AQUA:'#1aa6b7', Hisense:'#3c9e4a', TCL:'#f0a020' };
+                AQUA:'#1aa6b7', Hisense:'#3c9e4a', TCL:'#e4002b' };
 
 let lang = 'vi', src = 'all', week = null, DATA = null;
 const $ = s => document.querySelector(s);
@@ -166,15 +170,15 @@ function render() {
     const tiles = items.slice().sort((x, y) => x.days - y.days).slice(0, src === 'all' ? 8 : 6).map(it => {
       const S = SOURCES[it.source] || SOURCES.youtube;
       const isVideo = it.source === 'youtube' || it.type === 'video' || it.type === 'reel';
-      const th = thumbOf(it);
-      return `<a class="v" href="${esc(linkOf(it))}" target="_blank" rel="noopener">
+      const th = thumbOf(it), isPaid = st.paid.has(it.source + ':' + it.id);
+      return `<a class="v${isPaid ? ' paid' : ''}" href="${esc(linkOf(it))}" target="_blank" rel="noopener">
         <div class="thumb${th ? '' : ' noimg'}" style="--c:${c}">
           ${th ? `<img loading="lazy" src="${esc(th)}" alt=""
                onerror="this.closest('.thumb').classList.add('noimg')">` : ''}
           ${isVideo ? '<span class="play">▶</span>' : ''}
           ${it.len ? `<span class="len">${esc(it.len)}</span>` : ''}
           ${src === 'all' ? `<span class="badge">${esc(SOURCES[it.source]?.[lang] || it.source)}</span>` : ''}
-          ${st.paid.has(it.source + ':' + it.id) ? `<span class="boost">${t.boost}</span>` : ''}
+          ${isPaid ? `<span class="boost">${t.boost}</span>` : ''}
         </div>
         <div class="vt">${esc(titleOf(it))}</div>
         <div class="vm">${t.ago(it.days)} · ${fmt(it.views || 0)} ${esc(S.metric[lang])}</div></a>`;
@@ -206,7 +210,7 @@ function renderGallery(t) {
     return `<div class="gbrand" style="--c:${c}">
       <h3><span class="dot" style="--c:${c}"></span>${esc(b.brand)} <small>${items.length}</small></h3>
       <div class="gstrip">${items.map(it => `
-        <figure class="gcard" data-brand="${esc(b.brand)}" data-id="${esc(it.id)}">
+        <figure class="gcard${st.paid.has('facebook:' + it.id) ? ' paid' : ''}" data-brand="${esc(b.brand)}" data-id="${esc(it.id)}">
           <div class="gimg"><img loading="lazy" src="${esc(it.image)}" alt="">
             ${st.paid.has('facebook:' + it.id) ? `<span class="boost">${t.boost}</span>` : ''}
             ${it.type !== 'post' ? '<span class="gplay">▶</span>' : ''}</div>

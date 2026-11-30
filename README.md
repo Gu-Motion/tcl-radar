@@ -1,4 +1,4 @@
-# Radar đối thủ · 竞品雷达
+# TCL Radar · TCL 雷达
 
 Trang theo dõi nội dung đối thủ hằng tuần trên kênh truyền thông, dành cho đội marketing.
 Theo dõi: **Samsung, Toshiba, LG, AQUA, Hisense** (bản Việt Nam).

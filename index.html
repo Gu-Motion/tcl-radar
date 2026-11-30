@@ -3,18 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radar đối thủ · Competitor Radar</title>
-<meta name="description" content="Theo dõi nội dung đối thủ hằng tuần — Samsung, Toshiba, LG, AQUA, Hisense">
+<title>TCL Radar · 竞品雷达</title>
+<meta name="description" content="TCL Radar — theo dõi nội dung đối thủ hằng tuần: Samsung, Toshiba, LG, AQUA, Hisense">
+<meta name="theme-color" content="#e4002b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23e4002b'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='900' fill='white' text-anchor='middle'%3ETCL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://i.ytimg.com">
-<link rel="stylesheet" href="assets/style.css?v=20261123c">
+<link rel="stylesheet" href="assets/style.css?v=20261130t">
 </head>
 <body>
-<div class="wrap">
 
-  <header class="top">
-    <div class="titles">
-      <h1 data-t="title"></h1>
-      <div class="sub" id="sub"></div>
+<div class="band">
+  <div class="bandin">
+    <div class="brandmark">
+      <span class="logo">TCL</span>
+      <span class="radar">Radar</span>
     </div>
     <div class="controls">
       <div class="seg" id="langSeg" role="group" aria-label="Language">
@@ -23,6 +25,18 @@
       </div>
       <select id="weekSel" aria-label="week"></select>
     </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="top">
+    <div class="titles">
+      <h1 data-t="title"></h1>
+      <div class="tagline" data-t="tagline"></div>
+      <div class="sub" id="sub"></div>
+    </div>
+    <div class="legend"><i></i><span data-t="legend"></span></div>
   </header>
 
   <nav class="seg sources" id="srcSeg" role="group" aria-label="Source"></nav>
@@ -56,6 +70,7 @@
   <div id="brands"></div>
 
   <footer>
+    <div class="fmark"><span class="logo sm">TCL</span> Radar</div>
     <p id="f1"></p>
     <p id="f2"></p>
     <p id="f3"></p>
@@ -68,6 +83,6 @@
     <div class="lbcap"></div>
   </div>
 </div>
-<script src="assets/app.js?v=20261123c"></script>
+<script src="assets/app.js?v=20261130t"></script>
 </body>
 </html>
