@@ -1,0 +1,758 @@
+{
+ "week": "2026-12-28",
+ "sources": [
+  "youtube"
+ ],
+ "brands": [
+  {
+   "brand": "Samsung",
+   "channels": {
+    "youtube": {
+     "name": "Samsung Vietnam",
+     "name_zh": "三星越南",
+     "url": "https://www.youtube.com/user/samsungvietnam/videos"
+    },
+    "facebook": {
+     "name": "Samsung Vietnam",
+     "name_zh": "三星越南",
+     "url": "https://www.facebook.com/SamsungVietnam"
+    }
+   },
+   "items": [
+    {
+     "source": "youtube",
+     "id": "4XRc3biWPok",
+     "title": "MÂM CƠM TẾT: CHÍN NGƯỜI MƯỜI GU, MÓN NÀO CŨNG ĐÚNG Ý! | SAMSUNG",
+     "len": "0:35",
+     "views": 574000,
+     "days": 3,
+     "title_zh": "年夜饭众口难调，每道菜都称心！| 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "OHDL5GH3H7M",
+     "title": "GIẶT GIŨ TRONG TẦM TAY, ĐÓN TẾT NHƯ Ý CÙNG SMARTTHINGS | SAMSUNG",
+     "len": "0:35",
+     "views": 602000,
+     "days": 3,
+     "title_zh": "洗衣尽在掌握，借 SmartThings 迎称心春节 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "9GKazGbronM",
+     "title": "ĐI CHƠI TẾT THẢNH THƠI, CHẲNG LO QUÊN TRƯỚC QUÊN SAU NHỜ TUYỆT CHIÊU GÌ? | SAMSUNG",
+     "len": "0:35",
+     "views": 764000,
+     "days": 3,
+     "title_zh": "春节出游轻松自在，不再丢三落四，靠什么妙招？| 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "rRr5Rpli9pY",
+     "title": "The First Look 2027 | Teaser | Samsung",
+     "len": "0:28",
+     "views": 383,
+     "days": 4,
+     "title_zh": "The First Look 2027 | 预告片 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "Sj8x8-3zoqk",
+     "title": "SAMSUNG AI MINI LED - TẾT LỚN NHƯ Ý, THĂNG HẠNG NGAY | SAMSUNG",
+     "len": "0:31",
+     "views": 1200000,
+     "days": 5,
+     "title_zh": "三星 AI Mini LED —— 春节称心如意，立即升级 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "qykue9Asyxo",
+     "title": "SAMSUNG AI MICRO RGB - TẾT LỚN NHƯ Ý, THĂNG HẠNG NGAY | SAMSUNG",
+     "len": "0:31",
+     "views": 1500000,
+     "days": 5,
+     "title_zh": "三星 AI Micro RGB —— 春节称心如意，立即升级 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "1SlA-InXq0Q",
+     "title": "LÀM GÌ ĐỂ TẾT ĐÔNG NGƯỜI AI CŨNG VUI ĐÚNG Ý? | SAMSUNG",
+     "len": "1:23",
+     "views": 469,
+     "days": 6,
+     "title_zh": "春节人多，怎样让每个人都开心称意？| 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "YoodK5nmQsI",
+     "title": "Official Invitation | The First Look 2027 | Samsung",
+     "len": "0:14",
+     "views": 1300,
+     "days": 14,
+     "title_zh": "官方邀请 | The First Look 2027 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "6Zvi1WewYBY",
+     "title": "Holiday memories made here | Samsung",
+     "len": "0:15",
+     "views": 3100000,
+     "days": 14,
+     "title_zh": "在这里留下节日回忆 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "T1s30OkjcF0",
+     "title": "Recap Galaxy Run 2026: Tiếp nối hành trình “Tiếp từng bước tiến” | Samsung",
+     "len": "2:22",
+     "views": 477,
+     "days": 14,
+     "title_zh": "Galaxy Run 2026 回顾：延续「步步向前」之旅 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "1My6YeTuLOo",
+     "title": "Tỷ lý do Nhập Hội Galaxy tại Welcome To Galaxy Festival | Samsung",
+     "len": "1:37",
+     "views": 229000,
+     "days": 21,
+     "title_zh": "在 Welcome To Galaxy Festival 加入 Galaxy 的亿万个理由 | 三星"
+    },
+    {
+     "source": "youtube",
+     "id": "XDMnuLjxB84",
+     "title": "Galaxy A18 | A08 Mới - Bền mượt cực đã",
+     "len": "0:35",
+     "views": 1700000,
+     "days": 21,
+     "title_zh": "全新 Galaxy A18 | A08 —— 耐用流畅超给力"
+    },
+    {
+     "source": "youtube",
+     "id": "ysdLNGbf5_o",
+     "title": "SmartThings | Care Insight",
+     "len": "0:54",
+     "views": 907,
+     "days": 30,
+     "title_zh": "SmartThings | 关怀洞察"
+    },
+    {
+     "source": "youtube",
+     "id": "LFhVyQzlIU8",
+     "title": "SmartThings | Location Based Care",
+     "len": "0:59",
+     "views": 300,
+     "days": 30,
+     "title_zh": "SmartThings | 基于位置的关怀"
+    }
+   ]
+  },
+  {
+   "brand": "Toshiba",
+   "channels": {
+    "youtube": {
+     "name": "Toshiba Lifestyle Vietnam",
+     "name_zh": "东芝生活越南",
+     "url": "https://www.youtube.com/@ToshibalifestyleVietnam/videos"
+    },
+    "facebook": {
+     "name": "Toshiba Lifestyle Vietnam",
+     "name_zh": "东芝生活越南",
+     "url": "https://www.facebook.com/ToshibaLifestyleVietnam"
+    }
+   },
+   "items": [
+    {
+     "source": "youtube",
+     "id": "TyQZc3XXLeM",
+     "title": "NHÌN LẠI TOSHIBA 2026: HÀNH TRÌNH LAN TỎA GIÁ TRỊ NGUYÊN BẢN ❤️",
+     "len": "1:41",
+     "views": 166,
+     "days": 1,
+     "title_zh": "回顾东芝 2026：传递本真价值之旅 ❤️"
+    },
+    {
+     "source": "youtube",
+     "id": "G03giUHpSpM",
+     "title": "HÀNH TRÌNH GẦN 100 NĂM CỦA MÁY GIẶT TOSHIBA | CHĂM CHÚT TỪ NHỮNG ĐIỀU NHỎ NHẤT",
+     "len": "1:38",
+     "views": 194,
+     "days": 3,
+     "title_zh": "东芝洗衣机近百年历程 | 从最细微处用心呵护"
+    },
+    {
+     "source": "youtube",
+     "id": "M5RbAlN0Mrs",
+     "title": "BÌNH PHƯỚC ƠI, KHAI HỘI SĂN QUÀ: RỘN RÀNG SẮM XUÂN, NHẬN LỘC MAY MẮN! 🥳🎊",
+     "len": "0:19",
+     "views": 7000,
+     "days": 5,
+     "title_zh": "平福，开启抢礼盛会：热闹备年货，领好运之福！🥳🎊"
+    },
+    {
+     "source": "youtube",
+     "id": "dhZ8XXO7Hf4",
+     "title": "ĐÀ NẴNG “LÊN KÈO” ĐÓN TẾT: RỘN RÀNG SẮM XUÂN, NHẬN LỘC MAY MẮN 🧧🎉",
+     "len": "0:19",
+     "views": 49000,
+     "days": 5,
+     "title_zh": "岘港「约起来」迎春节：热闹备年货，领好运之福 🧧🎉"
+    },
+    {
+     "source": "youtube",
+     "id": "gOYXvUeKD-I",
+     "title": "Giải Thích Và Cách Xử Lý Hiện Tượng Đóng Tuyết, Đọng Sương Bên Trong Ngăn Đông Và Ngăn Mát Tủ Lạnh",
+     "len": "2:11",
+     "views": 154,
+     "days": 6,
+     "title_zh": "冰箱冷冻室与冷藏室结霜、凝露现象的原因及处理方法"
+    },
+    {
+     "source": "youtube",
+     "id": "HaBl3Zu73o0",
+     "title": "3 BƯỚC NHANH TAY, LỘC IPHONE DUO TRONG TẦM TAY!",
+     "len": "0:59",
+     "views": 202,
+     "days": 8,
+     "title_zh": "3 步快手操作，iPhone Duo 好礼触手可得！"
+    },
+    {
+     "source": "youtube",
+     "id": "iJtAKYmz30c",
+     "title": "Toshiba Lifestyle | Từng Chi Tiết Chăm Chút Cho Những Khoảnh Khắc Đáng Nhớ",
+     "len": "2:21",
+     "views": 279,
+     "days": 14,
+     "title_zh": "东芝生活 | 每个细节都为难忘时刻用心打造"
+    },
+    {
+     "source": "youtube",
+     "id": "FEttv45tq-Q",
+     "title": "Bếp Từ Đôi Toshiba TempMaster IH-50H2UV - LÀM CHỦ NHIỆT ĐỘ – NÂNG TẦM VỊ NGON",
+     "len": "0:38",
+     "views": 506,
+     "days": 28,
+     "title_zh": "东芝 TempMaster 双头电磁炉 IH-50H2UV —— 掌控温度，提升美味"
+    },
+    {
+     "source": "youtube",
+     "id": "a4tRYWuRvVk",
+     "title": "TRẢI NGHIỆM “GÓC ĂN NGON, UỐNG LÀNH” TẠI CO-WORKING SPACE WORKFLOW CÙNG TOSHIBA JAPANDi",
+     "len": "1:13",
+     "views": 630,
+     "days": 30,
+     "title_zh": "在 WORKFLOW 共享办公空间与东芝 JAPANDi 体验「好吃好喝角」"
+    },
+    {
+     "source": "youtube",
+     "id": "ANQF7DmdSrg",
+     "title": "SỰ KIỆN “GIAN BẾP THƯƠNG GIA – THĂNG HẠNG MÓN NHÀ” CÙNG LÒ VI SÓNG VÀ TỦ LẠNH JAPANDi",
+     "len": "2:00",
+     "views": 310,
+     "days": 30,
+     "title_zh": "「商务舱厨房 —— 家常菜升舱」活动：JAPANDi 微波炉与冰箱"
+    },
+    {
+     "source": "youtube",
+     "id": "3oyNKGkGw3s",
+     "title": "[iTVC] ĐIỀU HÒA TOSHIBA F2 SERIES - ĐỂ MÁT LÀNH LÀ CHUYỆN THƯỜNG NHẬT",
+     "len": "0:41",
+     "views": 1400,
+     "days": 30,
+     "title_zh": "[iTVC] 东芝 F2 系列空调 —— 清凉是日常"
+    },
+    {
+     "source": "youtube",
+     "id": "5Tghof-CdEo",
+     "title": "ĐIỀU HÒA TOSHIBA F2 SERIES - CÙNG ĐÓN CHỜ ĐIỀU THƯỜNG NHẬT MỚI",
+     "len": "0:11",
+     "views": 654,
+     "days": 60,
+     "title_zh": "东芝 F2 系列空调 —— 一起迎接新日常"
+    },
+    {
+     "source": "youtube",
+     "id": "bFKyDG7jPfc",
+     "title": "TỦ LẠNH ĐỌNG SƯƠNG, “TOÁT MỒ HÔI”: CÓ PHẢI ĐANG BỊ HƯ? 🤔",
+     "len": "1:55",
+     "views": 609,
+     "days": 60,
+     "title_zh": "冰箱凝露「冒汗」：是坏了吗？🤔"
+    },
+    {
+     "source": "youtube",
+     "id": "DbuGhVxei2U",
+     "title": "Công nghệ OriginClean Từ Máy Rửa Chén Toshiba - Giữ Trọn Sạch Bong, Khô Ráo Sạch Khuẩn",
+     "len": "0:15",
+     "views": 471000,
+     "days": 60,
+     "title_zh": "东芝洗碗机 OriginClean 技术 —— 洁净如新，干爽除菌"
+    }
+   ]
+  },
+  {
+   "brand": "LG",
+   "channels": {
+    "youtube": {
+     "name": "LG Vietnam",
+     "name_zh": "LG 越南",
+     "url": "https://www.youtube.com/@LGVietnam/videos"
+    },
+    "facebook": {
+     "name": "LG Vietnam",
+     "name_zh": "LG 越南",
+     "url": "https://www.facebook.com/LGEVietnam"
+    }
+   },
+   "items": [
+    {
+     "source": "youtube",
+     "id": "SHvZepy22fo",
+     "title": "Trả dần thảnh thơi - Đón mùa lễ hội",
+     "len": "0:11",
+     "views": 445000,
+     "days": 11,
+     "title_zh": "轻松分期 —— 迎接节日季"
+    },
+    {
+     "source": "youtube",
+     "id": "OPA8mU7L2T0",
+     "title": "ALO BÁC SĨ: KHĂN ẨM LÀ MẦM BỆNH?",
+     "len": "3:34",
+     "views": 109000,
+     "days": 14,
+     "title_zh": "Alo 医生：湿抹布是病菌温床？"
+    },
+    {
+     "source": "youtube",
+     "id": "4Ryp1EkraIg",
+     "title": "Cùng LG khám phá QH House | giải pháp sống thông minh nâng tầm cuộc sống gia đình",
+     "len": "5:22",
+     "views": 257,
+     "days": 21,
+     "title_zh": "与 LG 一起探索 QH House | 提升家庭生活的智能方案"
+    },
+    {
+     "source": "youtube",
+     "id": "_osTzgR6jqM",
+     "title": "CÂU HỎI KINH ĐIỂN, ĐÁP THEO CÁCH RIÊNG",
+     "len": "2:45",
+     "views": 283,
+     "days": 30,
+     "title_zh": "经典问题，独特回答"
+    },
+    {
+     "source": "youtube",
+     "id": "hBwfaytpuYY",
+     "title": "Trải nghiệm phong cách sống tinh tế cùng LG Objet Collection tại Phương House",
+     "len": "4:20",
+     "views": 550,
+     "days": 30,
+     "title_zh": "在 Phương House 体验 LG Objet Collection 的精致生活方式"
+    },
+    {
+     "source": "youtube",
+     "id": "kCausGefiNw",
+     "title": "Giải pháp thông minh trong thiết kế thương mại cùng LG",
+     "len": "13:21",
+     "views": 136,
+     "days": 30,
+     "title_zh": "LG 商业设计智能解决方案"
+    },
+    {
+     "source": "youtube",
+     "id": "hWeSXmtgZ54",
+     "title": "Hành trình kiến tạo chốn trở về tiện nghi cùng hệ sinh thái thiết bị LG",
+     "len": "2:53",
+     "views": 171,
+     "days": 30,
+     "title_zh": "用 LG 家电生态打造舒适归宿之旅"
+    },
+    {
+     "source": "youtube",
+     "id": "jMZ6BDMvZgE",
+     "title": "LG HOTEL TV - TRẢI NGHIỆM HIỂN THỊ  5 SAO CỦA NGÀNH DỊCH VỤ LƯU TRÚ",
+     "len": "13:31",
+     "views": 392,
+     "days": 30,
+     "title_zh": "LG 酒店电视 —— 住宿业的五星显示体验"
+    },
+    {
+     "source": "youtube",
+     "id": "RGnCzFpKc6s",
+     "title": "Khám phá hệ sinh thái LG trong không gian sống của NTK Đỗ Mạnh Cường",
+     "len": "5:35",
+     "views": 153,
+     "days": 30,
+     "title_zh": "在设计师 Đỗ Mạnh Cường 的居所探索 LG 生态"
+    },
+    {
+     "source": "youtube",
+     "id": "LAzfT9NEUgc",
+     "title": "LAN TỎA TRI THỨC, CHẮP CÁNH ƯỚC MƠ CÙNG LG AMBASSADOR CHALLENGE 2026",
+     "len": "2:29",
+     "views": 175,
+     "days": 30,
+     "title_zh": "传播知识，放飞梦想 —— LG Ambassador Challenge 2026"
+    },
+    {
+     "source": "youtube",
+     "id": "ELSnViTmqj0",
+     "title": "CÙNG LG ELECTRONICS VIETNAM KIẾN TẠO MÔI TRƯỜNG HỌC TẬP TỐT HƠN CHO THẾ HỆ TƯƠNG LAI",
+     "len": "2:57",
+     "views": 250,
+     "days": 60,
+     "title_zh": "与 LG 电子越南一起为下一代打造更好的学习环境"
+    },
+    {
+     "source": "youtube",
+     "id": "6Vth2jeJAJ4",
+     "title": "Máy giặt LG + AI Wash 2.0: Bớt phải chọn, thêm phần tận hưởng",
+     "len": "0:31",
+     "views": 21000,
+     "days": 60,
+     "title_zh": "LG 洗衣机 + AI Wash 2.0：少做选择，多些享受"
+    },
+    {
+     "source": "youtube",
+     "id": "s7HRZozac_g",
+     "title": "NHÌN LẠI KHOẢNH KHẮC SÁNG TẠO, HOÀN THIỆN BỘ SƯU TẬP THỜI TRANG CHUẨN HÀN TẠI ANOTHER SAIGON BY LG!",
+     "len": "1:16",
+     "views": 311,
+     "days": 90,
+     "title_zh": "回顾在 Another Saigon by LG 完成韩式时装系列的创意时刻！"
+    },
+    {
+     "source": "youtube",
+     "id": "DkpGe6EUXL8",
+     "title": "LG OLED ULTRAGEAR GX9 - MỞ RỘNG CUỘC CHƠI, NỐI DÀI CUỘC VUI",
+     "len": "1:07",
+     "views": 334,
+     "days": 90,
+     "title_zh": "LG OLED UltraGear GX9 —— 扩展游戏，延续欢乐"
+    }
+   ]
+  },
+  {
+   "brand": "AQUA",
+   "channels": {
+    "youtube": {
+     "name": "AQUA Việt Nam",
+     "name_zh": "AQUA 越南",
+     "url": "https://www.youtube.com/@Aquavietnam/videos"
+    },
+    "facebook": {
+     "name": "AQUA Việt Nam",
+     "name_zh": "AQUA 越南",
+     "url": "https://www.facebook.com/aquavietnam"
+    }
+   },
+   "items": [
+    {
+     "source": "youtube",
+     "id": "o3bYYz8FCIU",
+     "title": "KẾT NỐI HAISMART, QUẢN LÝ TỦ LẠNH TRONG TẦM TAY 📲",
+     "len": "0:53",
+     "views": 125,
+     "days": 14,
+     "title_zh": "连接 HaiSmart，冰箱管理尽在掌握 📲"
+    },
+    {
+     "source": "youtube",
+     "id": "I2klno9fy4s",
+     "title": "HƯỚNG DẪN CÂN CHỈNH CỬA LỆCH TỦ LẠNH 4 CỬA AQUA SPACE SLIM",
+     "len": "1:24",
+     "views": 173,
+     "days": 30,
+     "title_zh": "AQUA Space Slim 四门冰箱门体歪斜调整指南"
+    },
+    {
+     "source": "youtube",
+     "id": "HM7im07jnR4",
+     "title": "HƯỚNG DẪN THÁO LẮP VÀ VỆ SINH KHAY KÍNH TỦ LẠNH 4 CỬA AQUA SPACE SLIM",
+     "len": "1:31",
+     "views": 377,
+     "days": 30,
+     "title_zh": "AQUA Space Slim 四门冰箱玻璃隔板拆装与清洁指南"
+    },
+    {
+     "source": "youtube",
+     "id": "2KulfF-NhCM",
+     "title": "KẾT NỐI APP HAISMART, ĐIỀU KHIỂN ĐIỀU HÒA NGAY TRÊN ĐIỆN THOẠI 📱",
+     "len": "0:48",
+     "views": 320,
+     "days": 30,
+     "title_zh": "连接 HaiSmart 应用，用手机控制空调 📱"
+    },
+    {
+     "source": "youtube",
+     "id": "zaeYypKEWDM",
+     "title": "SEA BADMINTON TOURNAMENT 2026: TRỌN VẸN BẢN LĨNH VÀ CẢM XÚC GIAO HỮU VIỆT - INDO! 🌟🏸",
+     "len": "1:58",
+     "views": 176,
+     "days": 120,
+     "title_zh": "SEA 羽毛球赛 2026：越南 - 印尼友谊赛的实力与激情！🌟🏸"
+    },
+    {
+     "source": "youtube",
+     "id": "s1sQqPgBOYg",
+     "title": "[RECAP] AQUA CUP 2026: KHÉP LẠI HÀNH TRÌNH BÙNG NỔ CỦA NHỮNG ĐAM MÊ! 🏆🔥",
+     "len": "3:18",
+     "views": 401,
+     "days": 120,
+     "title_zh": "[回顾] AQUA CUP 2026：激情之旅圆满落幕！🏆🔥"
+    },
+    {
+     "source": "youtube",
+     "id": "lMRGL49VvB0",
+     "title": "TỦ LẠNH AQUA GIỮ TRỌN HƯƠNG VỊ NGUYÊN BẢN —NÂNG TẦM BỮA ĂN GIA ĐÌNH 🥩🥗",
+     "len": "1:02",
+     "views": 214,
+     "days": 150,
+     "title_zh": "AQUA 冰箱锁住原汁原味 —— 提升家庭餐桌 🥩🥗"
+    },
+    {
+     "source": "youtube",
+     "id": "4QFESXMyYpE",
+     "title": "REVIEW CHIẾC TỦ LẠNH \"HIỂU Ý\" BA MẸ NHẤT CỦA HƯƠNG LÝ 🎬",
+     "len": "3:10",
+     "views": 338,
+     "days": 210,
+     "title_zh": "Hương Lý 测评最懂爸妈的冰箱 🎬"
+    },
+    {
+     "source": "youtube",
+     "id": "nw_O8xsGJJk",
+     "title": "🏠NHÀ MỚI CHO BA MẸ, CẦN MỘT \"QUẢN GIA\" TỦ LẠNH AQUA SPACE FIT TẬN TÂM",
+     "len": "3:03",
+     "views": 184,
+     "days": 210,
+     "title_zh": "🏠给爸妈的新家，需要一位贴心「管家」：AQUA Space Fit 冰箱"
+    },
+    {
+     "source": "youtube",
+     "id": "-7jlZRRH5Z0",
+     "title": "NIỀM TIN NỐI TIẾP – KHI TỔ ẤM MỚI VẪN LÀ NGƯỜI BẠN CŨ AQUA 🏠💙",
+     "len": "3:16",
+     "views": 523,
+     "days": 210,
+     "title_zh": "信任延续 —— 新家里依旧是老朋友 AQUA 🏠💙"
+    },
+    {
+     "source": "youtube",
+     "id": "Sf4BNmp8uLE",
+     "title": "TRỞ THÀNH TRI KỶ TIẾP THEO CỦA AQUA: Tại sao không? ✨ TẬP 2 - GÕ CỬA NHÀ TRI KỶ",
+     "len": "3:32",
+     "views": 396,
+     "days": 240,
+     "title_zh": "成为 AQUA 的下一位知己：为什么不呢？✨ 第 2 集 —— 敲开知己家门"
+    },
+    {
+     "source": "youtube",
+     "id": "KuE1GKtycQg",
+     "title": "GÕ CỬA NHÀ TRI KỶ TẬP 1: KHI CĂN HỘ CHUNG CƯ CÓ THÊM \"TRI KỶ\" ĐO NI ĐÓNG GIÀY! 🏙️✨",
+     "len": "3:31",
+     "views": 354,
+     "days": 270,
+     "title_zh": "敲开知己家门第 1 集：公寓里多了一位量身定制的「知己」！🏙️✨"
+    },
+    {
+     "source": "youtube",
+     "id": "MMM1Bd-SEsk",
+     "title": "⭐️FACTORY TOUR 2026: GIẢI MÃ \"CHẤT LƯỢNG TIN CẬY\" CỦA AQUA VIỆT NAM",
+     "len": "1:30",
+     "views": 869,
+     "days": 300,
+     "title_zh": "⭐️工厂参观 2026：解码 AQUA 越南的「可靠品质」"
+    },
+    {
+     "source": "youtube",
+     "id": "kKpfxJ3j3Xc",
+     "title": "CẢM ƠN BẠN – VÌ ĐÃ CÙNG AQUA VIẾT NÊN 30 NĂM RỰC RỠ 🎇",
+     "len": "3:16",
+     "views": 1300,
+     "days": 300,
+     "title_zh": "感谢你 —— 与 AQUA 共同书写辉煌 30 年 🎇"
+    }
+   ]
+  },
+  {
+   "brand": "Hisense",
+   "channels": {
+    "youtube": {
+     "name": "Hisense Vietnam",
+     "name_zh": "海信越南",
+     "url": "https://www.youtube.com/@HisenseVietnam/videos"
+    },
+    "facebook": {
+     "name": "Hisense Vietnam",
+     "name_zh": "海信越南",
+     "url": "https://www.facebook.com/Hisense.Vietnam"
+    }
+   },
+   "items": [
+    {
+     "source": "youtube",
+     "id": "vfkCCR6cA7Q",
+     "title": "🦉🍿 Tại sao phải chen chúc quanh một màn hình nhỏ khi bạn có thể mang cả rạp chiếu phim về nhà?",
+     "len": "0:22",
+     "views": 22,
+     "days": 90,
+     "title_zh": "🦉🍿 能把整个影院搬回家，何必挤在小屏幕前？"
+    },
+    {
+     "source": "youtube",
+     "id": "bUq93ftpRBY",
+     "title": "🦎✨ Đến tắc kè hoa còn phải ấn tượng trước những sắc màu này",
+     "len": "0:21",
+     "views": 12,
+     "days": 90,
+     "title_zh": "🦎✨ 连变色龙都要被这些色彩惊艳"
+    },
+    {
+     "source": "youtube",
+     "id": "Vpi5njvk1sQ",
+     "title": "🎬🎮 Đêm xem phim, đêm gaming hay đơn giản là muốn trải nghiệm màn hình lớn hơn",
+     "len": "2:31",
+     "views": 14,
+     "days": 90,
+     "title_zh": "🎬🎮 电影之夜、游戏之夜，或只是想体验更大的屏幕"
+    },
+    {
+     "source": "youtube",
+     "id": "N1HbcuXvYXA",
+     "title": "Có Những Giấc Mơ Bắt Đầu Từ Sân Cỏ Đơn Sơ | Hisense × FIFA World Cup 2026™",
+     "len": "4:22",
+     "views": 66,
+     "days": 210,
+     "title_zh": "有些梦想始于简陋的球场 | 海信 × FIFA World Cup 2026™"
+    },
+    {
+     "source": "youtube",
+     "id": "WzIzUa1-oBk",
+     "title": "See Every Shadow. Feel Every Frame. | Hisense × Phantom Blade Zero",
+     "len": "0:50",
+     "views": 28,
+     "days": 210,
+     "title_zh": "看清每一道阴影，感受每一帧 | 海信 × 影之刃零"
+    },
+    {
+     "source": "youtube",
+     "id": "VtUZQPFfMnY",
+     "title": "HISENSE RQ600P7AB PUREVIEW",
+     "len": "2:33",
+     "views": 111,
+     "days": 210,
+     "title_zh": "海信 RQ600P7AB PUREVIEW"
+    },
+    {
+     "source": "youtube",
+     "id": "QavJmuuWnc8",
+     "title": "X ZONE MASTER | HISENSE",
+     "len": "1:50",
+     "views": 575,
+     "days": 210,
+     "title_zh": "X ZONE MASTER | 海信"
+    },
+    {
+     "source": "youtube",
+     "id": "rt7SCWOQ0nk",
+     "title": "Hisense tại IFA 2025 | Nhà tài trợ chính thức của FIFA World Cup 2026™",
+     "len": "2:18",
+     "views": 130,
+     "days": 300,
+     "title_zh": "海信亮相 IFA 2025 | FIFA World Cup 2026™ 官方赞助商"
+    },
+    {
+     "source": "youtube",
+     "id": "zUFq7nHeo9o",
+     "title": "✨ Innovating a Brighter Life with Hisense || CES 2026",
+     "len": "2:04",
+     "views": 59,
+     "days": 330,
+     "title_zh": "✨ 海信创新点亮美好生活 || CES 2026"
+    },
+    {
+     "source": "youtube",
+     "id": "vg08qTrivXo",
+     "title": "🏆 A Legacy of Innovation ✨",
+     "len": "2:58",
+     "views": 13,
+     "days": 330,
+     "title_zh": "🏆 创新传承 ✨"
+    },
+    {
+     "source": "youtube",
+     "id": "oPTreb5tbFk",
+     "title": "CES2026 OPENING",
+     "len": "1:14",
+     "views": 14,
+     "days": 330,
+     "title_zh": "CES2026 开幕"
+    },
+    {
+     "source": "youtube",
+     "id": "qO6HjyHl_gY",
+     "title": "Công nghệ HI-NANO của Hisense đảm bảo mỗi hơi thở bạn hít vào đều trong lành và an tâm tuyệt đối",
+     "len": "1:08",
+     "views": 119,
+     "days": 330,
+     "title_zh": "海信 HI-NANO 技术让每一口呼吸都清新安心"
+    },
+    {
+     "source": "youtube",
+     "id": "rhbSL30mCwM",
+     "title": "Chức năng Fresh Air của Điều hòa Hisense chính là cứu tinh dành cho bạn!",
+     "len": "1:06",
+     "views": 57,
+     "days": 330,
+     "title_zh": "海信空调新风功能就是你的救星！"
+    },
+    {
+     "source": "youtube",
+     "id": "yXzmqPaFQyI",
+     "title": "Tại sao ngày càng nhiều người chọn Hisense khi mua điều hòa?",
+     "len": "0:55",
+     "views": 56,
+     "days": 330,
+     "title_zh": "为什么越来越多人买空调选海信？"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "title": {
+    "vi": "Tết lên YouTube: Samsung tung 6 video Tết trong 6 ngày, cả 5 bản ngắn đều vượt 570.000 lượt; Toshiba đẩy video “Rộn ràng sắm xuân” theo từng tỉnh",
+    "zh": "春节内容登上 YouTube：三星 6 天内发布 6 条春节视频，5 条短版均超过 57 万次；东芝按省份投放「热闹备年货」视频"
+   },
+   "body": {
+    "vi": "Samsung đăng 7 video trong 7 ngày (tuần trước 0), trong đó 6 video Tết. Hai bản 0:31 “Tết lớn như ý, thăng hạng ngay” cho AI Micro RGB (1,5 triệu lượt sau 5 ngày) và AI Mini LED (1,2 triệu). Ba bản 0:35 đăng cùng ngày cách đây 3 ngày: “Đi chơi Tết thảnh thơi” (764.000), “Giặt giũ trong tầm tay, đón Tết như ý cùng SmartThings” (602.000), “Mâm cơm Tết: chín người mười gu” (574.000). Đây chính là các reel Tết đã chạy trên Facebook tuần trước, nay cắt ngắn đưa lên YouTube. Bản dài 1:23 “Làm gì để Tết đông người ai cũng vui đúng ý?” chỉ 469 lượt: ngân sách dồn vào bản ngắn 30–35 giây. Cụm “như ý / đúng ý” tiếp tục xuyên suốt. Teaser “The First Look 2027” (0:28) chỉ 383 lượt, chưa được đẩy. Galaxy A18 | A08 bản 0:35 tiếp tục tăng từ 1,2 lên 1,7 triệu. Toshiba có 5 video mới (tuần trước 1): hai video 0:19 “Rộn ràng sắm xuân, nhận lộc may mắn” gắn địa phương — Đà Nẵng 49.000 lượt (khoảng 88 lần trung vị kênh 558, có dấu hiệu đẩy media) và Bình Phước 7.000 (khoảng 13 lần, dưới ngưỡng 10.000 nên chưa gắn nhãn). Đây là lần đầu Toshiba làm video Tết theo từng tỉnh; ba video còn lại (tổng kết năm 2026, 100 năm máy giặt, xử lý đóng tuyết tủ lạnh) chỉ 154–194 lượt.",
+    "zh": "三星 7 天发布 7 条视频（上周 0 条），其中 6 条为春节内容。两条 0:31「春节称心如意，立即升级」分别推广 AI Micro RGB（5 天 150 万次）和 AI Mini LED（120 万次）。三条 0:35 于 3 天前同日发布：「春节出游轻松自在」（76.4 万）、「洗衣尽在掌握，借 SmartThings 迎称心春节」（60.2 万）、「年夜饭众口难调」（57.4 万）。这些正是上周在 Facebook 投放的春节 reel，剪成短版搬到 YouTube。1:23 长版「春节人多，怎样让每个人都开心称意？」仅 469 次：预算集中在 30–35 秒短版。「称心 / 合意」用语贯穿始终。「The First Look 2027」预告（0:28）仅 383 次，尚未投放。Galaxy A18 | A08 0:35 版继续从 120 万升至 170 万。东芝新增 5 条视频（上周 1 条）：两条 0:19「热闹备年货，领好运之福」按地方投放 —— 岘港 4.9 万次（约为频道中位数 558 的 88 倍，有投放迹象），平福 7,000 次（约 13 倍，未达 1 万门槛，未标注）。这是东芝首次按省份制作春节视频；其余三条（2026 年度回顾、洗衣机百年、冰箱结霜处理）仅 154–194 次。"
+   },
+   "source": "youtube"
+  },
+  {
+   "title": {
+    "vi": "LG im YouTube 11 ngày nhưng vẫn đẩy “Trả dần thảnh thơi” lên 445.000; AQUA và Hisense tiếp tục không có video mới",
+    "zh": "LG 在 YouTube 沉寂 11 天，但「轻松分期」继续投放至 44.5 万；AQUA 与海信仍无新视频"
+   },
+   "body": {
+    "vi": "LG không có video mới trong 7 ngày (video gần nhất 11 ngày). Video 0:11 “Trả dần thảnh thơi - Đón mùa lễ hội” tăng từ 124.000 lên 445.000 lượt, khoảng 1.500 lần trung vị kênh (297) — quảng cáo trả góp mùa lễ vẫn đang chạy mạnh. Ngược lại “Alo Bác sĩ: Khăn ẩm là mầm bệnh?” đứng ở 109.000 (tuần trước 110.000), có vẻ đã dừng đẩy. AQUA không có video mới (gần nhất khoảng 2 tuần, HaiSmart tủ lạnh 71 → 125 lượt). Hisense không có video mới khoảng 3 tháng. Cả ba hãng này chưa có video Tết trên YouTube.",
+    "zh": "LG 7 天内无新视频（最近一条已 11 天）。0:11「轻松分期 —— 迎接节日季」从 12.4 万升至 44.5 万次，约为频道中位数（297）的 1,500 倍 —— 节日分期广告仍在大力投放。相反，「Alo 医生：湿抹布是病菌温床？」停在 10.9 万（上周 11 万），似乎已停止投放。AQUA 无新视频（最近一条约 2 周前，HaiSmart 冰箱 71 → 125 次）。海信约 3 个月无新视频。这三家在 YouTube 上都还没有春节视频。"
+   },
+   "source": "youtube"
+  },
+  {
+   "title": {
+    "vi": "Tuần này không có dữ liệu Facebook: trình duyệt tích hợp đã đăng xuất Facebook",
+    "zh": "本周无 Facebook 数据：内置浏览器已退出 Facebook 登录"
+   },
+   "body": {
+    "vi": "Khi mở fanpage Samsung Vietnam, Facebook hiện hộp đăng nhập (“See more from Samsung”), tức trình duyệt tích hợp không còn đăng nhập. Theo quy trình, radar không tự đăng nhập nên bỏ qua toàn bộ phần Facebook tuần này (không có bài, không có ảnh thiết kế, tab Facebook tạm ẩn). Cần đăng nhập lại Facebook trong trình duyệt tích hợp của ứng dụng Claude trước lần chạy tới. Số liệu Facebook tuần trước vẫn xem được ở tuần 21/12.",
+    "zh": "打开三星越南主页时，Facebook 弹出登录框（“See more from Samsung”），说明内置浏览器已不再登录。按流程，雷达不会自行登录，因此本周跳过全部 Facebook 部分（无帖子、无设计截图，Facebook 标签暂时隐藏）。请在下次运行前于 Claude 应用的内置浏览器中重新登录 Facebook。上周的 Facebook 数据仍可在 12/21 周查看。"
+   },
+   "source": ""
+  }
+ ]
+}
